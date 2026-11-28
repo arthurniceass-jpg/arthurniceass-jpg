@@ -22,13 +22,11 @@ Construo aplicações inteiras, do banco à interface. Meus projetos nascem de p
 
 | | Projeto | O que é | Stack |
 |:--:|:--|:--|:--|
-| 🛒 | **[Nutri Lab Brasil](https://nutrilab-seven.vercel.app)** · [repo](https://github.com/arthurniceass-jpg/nutri-lab-brasil) | E-commerce de suplementos com painel do dono: faturamento, lucro, estoque, pedidos e fornecedores. Pagamento por Pix, cartão e boleto (Mercado Pago). | Next.js · Prisma · PostgreSQL |
+| 🛒 | **[Nutri Lab Brasil](https://nutrilab-seven.vercel.app)** · [repo](https://github.com/arthurniceass-jpg/nutri-lab-brasil) | E-commerce de suplementos com painel do dono: faturamento, lucro, estoque, pedidos e fornecedores. Pagamento por Pix, cartão e boleto (Mercado Pago). | Next.js · Python (FastAPI) · Prisma · PostgreSQL |
 | 🚚 | **[TransLog](https://translogbr.vercel.app)** · [repo](https://github.com/arthurniceass-jpg/translog) | Gestão de frota feita em equipe de 5 na faculdade: veículos, motoristas, viagens, manutenção, custos e alertas. API própria com JWT e testes. | React · Spring Boot · PostgreSQL |
 | 🗺️ | **Prospecta** 🔒 | Mapa com 4,7 milhões de negócios reais (Brasil, Portugal e EUA) que ainda não têm site: nota de oportunidade, funil de vendas, demo e proposta com aceite. | Next.js 16 · deck.gl · DuckDB |
 | 📱 | **[Consulta BR](https://github.com/arthurniceass-jpg/consulta-br)** | App mobile que consulta CNPJ, CEP, bancos e feriados pela BrasilAPI. Projeto em equipe. | Ionic · Angular |
 | 🦷 | **[Dr. Anderson Nicéas](https://dr-anderson-niceas.vercel.app)** · [repo](https://github.com/arthurniceass-jpg/dr-anderson-niceas) | Site institucional de cirurgião-dentista em Recife. | Next.js |
-| 🚗 | **[Gran Park](https://gran-park.vercel.app)** · [repo](https://github.com/arthurniceass-jpg/gran-park) | Site de estacionamento e lava-jato em Recife. | Next.js |
-| 💈 | **[VBS Barber](https://vbs-barber.vercel.app)** · [repo](https://github.com/arthurniceass-jpg/VBS-barber) | Site de barbearia com agendamento. | Next.js |
 
 ## 🧳 Bagagem
 

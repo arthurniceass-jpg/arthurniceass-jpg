@@ -20,12 +20,10 @@ RECIFE = timezone(timedelta(hours=-3))
 
 # (voo, destino no painel, repositório, site, stack)
 VOOS = [
-    ("AN-101", "NUTRI LAB BRASIL", "nutri-lab-brasil", "https://nutrilab-seven.vercel.app", "NEXT.JS"),
+    ("AN-101", "NUTRI LAB BRASIL", "nutri-lab-brasil", "https://nutrilab-seven.vercel.app", "NEXT.JS+PY"),
     ("AN-202", "TRANSLOG", "translog", "https://translogbr.vercel.app", "REACT+JAVA"),
     ("AN-303", "PORTFOLIO", "portfolio-v2", "https://arthurniceass.vercel.app", "REACT"),
     ("AN-404", "DR ANDERSON NICEAS", "dr-anderson-niceas", "https://dr-anderson-niceas.vercel.app", "NEXT.JS"),
-    ("AN-505", "GRAN PARK", "gran-park", "https://gran-park.vercel.app", "NEXT.JS"),
-    ("AN-606", "VBS BARBER", "VBS-barber", "https://vbs-barber.vercel.app", "NEXT.JS"),
 ]
 
 
