@@ -41,7 +41,7 @@ Construo aplicações inteiras, do banco à interface. Meus projetos nascem de p
 <!-- ATIVIDADE:INICIO -->
 | Data | Repositório | Último commit |
 |:--:|:--|:--|
-| `26/11` | [**nutri-lab-brasil**](https://github.com/arthurniceass-jpg/nutri-lab-brasil) | [fix: foto do Whey Isolado 3VS (imagem oficial, sem corte)](https://github.com/arthurniceass-jpg/nutri-lab-brasil/commit/3cc47031c2675e2b0f78d874c6a50c82dc2b336c) |
+| `18/12` | [**nutri-lab-brasil**](https://github.com/arthurniceass-jpg/nutri-lab-brasil) | [feat(backend): limites de cadastro e trava de conta mais justos](https://github.com/arthurniceass-jpg/nutri-lab-brasil/commit/bf595a331fb42111e4402935547dafde7bb6ee70) |
 | `25/11` | [**translog**](https://github.com/arthurniceass-jpg/translog) | [Merge pull request #7 from arthurniceass-jpg/feature/operacao-de-frota](https://github.com/arthurniceass-jpg/translog/commit/c6d778438c6f3abbbc42f158da2c2327155d61cc) |
 | `24/11` | [**consulta-br**](https://github.com/arthurniceass-jpg/consulta-br) | [Merge pull request #12 from arthurniceass-jpg/Feature/favoritos-Juarez](https://github.com/arthurniceass-jpg/consulta-br/commit/a026e16976352d306c793b899e52a4c481e13774) |
 | `19/10` | [**portfolio-v2**](https://github.com/arthurniceass-jpg/portfolio-v2) | [carrossel: só Nutri Lab, login do Super Doc Robô e TransLog](https://github.com/arthurniceass-jpg/portfolio-v2/commit/bea4babe40f83f3caeac6d8fa08824f436f801c1) |
